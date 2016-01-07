@@ -1,4 +1,6 @@
-Ceci est un projet test pour apprendre à utiliser Github. 
+Ce projet contient un CV directement accessible via GitHub : http://romainfarau.github.io.
+
+Le CV est actuellement en construction.
 
 #hop
 ##superhop
